@@ -25,7 +25,8 @@ It uses Sentence Transformers for text embeddings, ChromaDB for vector search, G
 college-rag-chatbot/
 ├── data/
 │   └── college_faq.csv
-├── screenshots/
+├── chatbot_answer.png.png
+├── fallback_test.png.png
 ├── app.py
 ├── requirements.txt
 ├── README.md
